@@ -1,0 +1,18 @@
+{
+  "name": "open-llm-vtuber-tiktok-live",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TikTok LIVE chat bridge for Open-LLM-VTuber proxy WebSocket",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/index.js --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "2.6.0",
+    "ws": "^8.18.0"
+  }
+}
